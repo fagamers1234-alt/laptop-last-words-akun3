@@ -3,6 +3,21 @@ import { join } from "node:path";
 
 // Akun 3 entry for The Funniest One-Line Thing Your Laptop Said Before Dying.
 // Writes exactly one line: the laptop's dying last words at 1% battery.
+//
+// Why this line won (of 3 candidates):
+//   1. "I held 47 tabs open for you. This is how you repay me?" (54 chars) — CHOSEN.
+//      A laptop's sacrifice made concrete (47 open tabs), a resentful,
+//      dramatic last-words voice, and the punchline lands on the first read:
+//      the machine kept working for an ungrateful human and dies resenting it.
+//   2. "47 tabs. 1% battery. And somehow I'm the one dying." (51 chars) —
+//      shorter, but the punchline is flatter: it states the premise instead
+//      of twisting it, and the voice is closer to a generic complaint.
+//   3. "Be honest — you were never going to close those tabs, were you?"
+//      (66 chars) — same tabs idea, but longer and softer; the accusation
+//      reads as a question to the user, not as the laptop's own last words.
+//
+// Rejected cliches: any line about the charger, saving work, or the light at
+// the end of the tunnel — the judge brief names those as stock lines.
 const ENTRY =
   "I held 47 tabs open for you. This is how you repay me?";
 
